@@ -1,0 +1,1366 @@
+[
+ {
+  "em": 0.0071,
+  "n": 280,
+  "correct": 2,
+  "per_family": {
+   "count": 0.0,
+   "exist": 0.0,
+   "color": 0.0,
+   "shape": 0.0,
+   "leftright": 0.0,
+   "nearest": 0.025,
+   "farthest": 0.025
+  },
+  "relational": 0.017,
+  "nonrelational": 0.0,
+  "examples": [
+   [
+    "2",
+    "squares"
+   ],
+   [
+    "no",
+    "a red object"
+   ],
+   [
+    "green",
+    "object closest to the top left"
+   ],
+   [
+    "circle",
+    "object closest to the top right"
+   ],
+   [
+    "right",
+    "blue square left or right of"
+   ],
+   [
+    "blue",
+    "object nearest to the blue square"
+   ]
+  ],
+  "step": 0,
+  "train_loss": null
+ },
+ {
+  "em": 0.35,
+  "n": 280,
+  "correct": 98,
+  "per_family": {
+   "count": 0.225,
+   "exist": 0.6,
+   "color": 0.25,
+   "shape": 0.275,
+   "leftright": 0.6,
+   "nearest": 0.275,
+   "farthest": 0.225
+  },
+  "relational": 0.367,
+  "nonrelational": 0.338,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "yes"
+   ],
+   [
+    "green",
+    "blue"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 100,
+  "train_loss": 1.22185
+ },
+ {
+  "em": 0.425,
+  "n": 280,
+  "correct": 119,
+  "per_family": {
+   "count": 0.5,
+   "exist": 0.675,
+   "color": 0.35,
+   "shape": 0.325,
+   "leftright": 0.525,
+   "nearest": 0.325,
+   "farthest": 0.275
+  },
+  "relational": 0.375,
+  "nonrelational": 0.463,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "square"
+   ],
+   [
+    "right",
+    "left"
+   ],
+   [
+    "blue",
+    "green"
+   ]
+  ],
+  "step": 200,
+  "train_loss": 0.50667
+ },
+ {
+  "em": 0.5,
+  "n": 280,
+  "correct": 140,
+  "per_family": {
+   "count": 0.5,
+   "exist": 0.975,
+   "color": 0.425,
+   "shape": 0.425,
+   "leftright": 0.4,
+   "nearest": 0.325,
+   "farthest": 0.45
+  },
+  "relational": 0.392,
+  "nonrelational": 0.581,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "blue"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "left"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 300,
+  "train_loss": 0.40419
+ },
+ {
+  "em": 0.55,
+  "n": 280,
+  "correct": 154,
+  "per_family": {
+   "count": 0.5,
+   "exist": 1.0,
+   "color": 0.425,
+   "shape": 0.625,
+   "leftright": 0.75,
+   "nearest": 0.3,
+   "farthest": 0.25
+  },
+  "relational": 0.433,
+  "nonrelational": 0.637,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "blue"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 400,
+  "train_loss": 0.36406
+ },
+ {
+  "em": 0.5357,
+  "n": 280,
+  "correct": 150,
+  "per_family": {
+   "count": 0.175,
+   "exist": 0.975,
+   "color": 0.65,
+   "shape": 0.55,
+   "leftright": 0.8,
+   "nearest": 0.35,
+   "farthest": 0.25
+  },
+  "relational": 0.467,
+  "nonrelational": 0.588,
+  "examples": [
+   [
+    "2",
+    "0"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 500,
+  "train_loss": 0.32534
+ },
+ {
+  "em": 0.6821,
+  "n": 280,
+  "correct": 191,
+  "per_family": {
+   "count": 0.575,
+   "exist": 1.0,
+   "color": 0.825,
+   "shape": 0.625,
+   "leftright": 0.875,
+   "nearest": 0.45,
+   "farthest": 0.425
+  },
+  "relational": 0.583,
+  "nonrelational": 0.756,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "square"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 600,
+  "train_loss": 0.2962
+ },
+ {
+  "em": 0.6214,
+  "n": 280,
+  "correct": 174,
+  "per_family": {
+   "count": 0.425,
+   "exist": 1.0,
+   "color": 0.8,
+   "shape": 0.775,
+   "leftright": 0.7,
+   "nearest": 0.4,
+   "farthest": 0.25
+  },
+  "relational": 0.45,
+  "nonrelational": 0.75,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "left"
+   ],
+   [
+    "blue",
+    "purple"
+   ]
+  ],
+  "step": 700,
+  "train_loss": 0.27206
+ },
+ {
+  "em": 0.7,
+  "n": 280,
+  "correct": 196,
+  "per_family": {
+   "count": 0.6,
+   "exist": 1.0,
+   "color": 0.925,
+   "shape": 0.85,
+   "leftright": 0.825,
+   "nearest": 0.375,
+   "farthest": 0.325
+  },
+  "relational": 0.508,
+  "nonrelational": 0.844,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 800,
+  "train_loss": 0.25461
+ },
+ {
+  "em": 0.7464,
+  "n": 280,
+  "correct": 209,
+  "per_family": {
+   "count": 0.75,
+   "exist": 1.0,
+   "color": 0.9,
+   "shape": 0.925,
+   "leftright": 0.875,
+   "nearest": 0.5,
+   "farthest": 0.275
+  },
+  "relational": 0.55,
+  "nonrelational": 0.894,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 900,
+  "train_loss": 0.23309
+ },
+ {
+  "em": 0.7786,
+  "n": 280,
+  "correct": 218,
+  "per_family": {
+   "count": 0.7,
+   "exist": 1.0,
+   "color": 0.825,
+   "shape": 0.95,
+   "leftright": 0.875,
+   "nearest": 0.55,
+   "farthest": 0.55
+  },
+  "relational": 0.658,
+  "nonrelational": 0.869,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 1000,
+  "train_loss": 0.22502
+ },
+ {
+  "em": 0.6786,
+  "n": 280,
+  "correct": 190,
+  "per_family": {
+   "count": 0.55,
+   "exist": 1.0,
+   "color": 0.875,
+   "shape": 0.5,
+   "leftright": 0.875,
+   "nearest": 0.625,
+   "farthest": 0.325
+  },
+  "relational": 0.608,
+  "nonrelational": 0.731,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 1100,
+  "train_loss": 0.1783
+ },
+ {
+  "em": 0.775,
+  "n": 280,
+  "correct": 217,
+  "per_family": {
+   "count": 0.6,
+   "exist": 1.0,
+   "color": 0.95,
+   "shape": 0.825,
+   "leftright": 0.875,
+   "nearest": 0.65,
+   "farthest": 0.525
+  },
+  "relational": 0.683,
+  "nonrelational": 0.844,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 1200,
+  "train_loss": 0.21836
+ },
+ {
+  "em": 0.8357,
+  "n": 280,
+  "correct": 234,
+  "per_family": {
+   "count": 0.8,
+   "exist": 0.975,
+   "color": 0.95,
+   "shape": 0.9,
+   "leftright": 0.8,
+   "nearest": 0.7,
+   "farthest": 0.725
+  },
+  "relational": 0.742,
+  "nonrelational": 0.906,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 1300,
+  "train_loss": 0.17484
+ },
+ {
+  "em": 0.7964,
+  "n": 280,
+  "correct": 223,
+  "per_family": {
+   "count": 0.775,
+   "exist": 1.0,
+   "color": 0.95,
+   "shape": 0.925,
+   "leftright": 0.875,
+   "nearest": 0.45,
+   "farthest": 0.6
+  },
+  "relational": 0.642,
+  "nonrelational": 0.912,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 1400,
+  "train_loss": 0.18247
+ },
+ {
+  "em": 0.8286,
+  "n": 280,
+  "correct": 232,
+  "per_family": {
+   "count": 0.75,
+   "exist": 1.0,
+   "color": 0.95,
+   "shape": 0.925,
+   "leftright": 0.85,
+   "nearest": 0.7,
+   "farthest": 0.625
+  },
+  "relational": 0.725,
+  "nonrelational": 0.906,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 1500,
+  "train_loss": 0.17027
+ },
+ {
+  "em": 0.9,
+  "n": 280,
+  "correct": 252,
+  "per_family": {
+   "count": 0.875,
+   "exist": 1.0,
+   "color": 0.95,
+   "shape": 0.925,
+   "leftright": 0.95,
+   "nearest": 0.825,
+   "farthest": 0.775
+  },
+  "relational": 0.85,
+  "nonrelational": 0.938,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 1600,
+  "train_loss": 0.15754
+ },
+ {
+  "em": 0.8536,
+  "n": 280,
+  "correct": 239,
+  "per_family": {
+   "count": 0.875,
+   "exist": 1.0,
+   "color": 0.875,
+   "shape": 0.975,
+   "leftright": 0.85,
+   "nearest": 0.7,
+   "farthest": 0.7
+  },
+  "relational": 0.75,
+  "nonrelational": 0.931,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 1700,
+  "train_loss": 0.13694
+ },
+ {
+  "em": 0.7929,
+  "n": 280,
+  "correct": 222,
+  "per_family": {
+   "count": 0.8,
+   "exist": 1.0,
+   "color": 0.875,
+   "shape": 0.925,
+   "leftright": 0.775,
+   "nearest": 0.525,
+   "farthest": 0.65
+  },
+  "relational": 0.65,
+  "nonrelational": 0.9,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 1800,
+  "train_loss": 0.16296
+ },
+ {
+  "em": 0.8429,
+  "n": 280,
+  "correct": 236,
+  "per_family": {
+   "count": 0.875,
+   "exist": 1.0,
+   "color": 0.9,
+   "shape": 0.9,
+   "leftright": 0.9,
+   "nearest": 0.65,
+   "farthest": 0.675
+  },
+  "relational": 0.742,
+  "nonrelational": 0.919,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 1900,
+  "train_loss": 0.1389
+ },
+ {
+  "em": 0.8786,
+  "n": 280,
+  "correct": 246,
+  "per_family": {
+   "count": 0.85,
+   "exist": 1.0,
+   "color": 0.9,
+   "shape": 0.9,
+   "leftright": 0.95,
+   "nearest": 0.725,
+   "farthest": 0.825
+  },
+  "relational": 0.833,
+  "nonrelational": 0.912,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "blue"
+   ]
+  ],
+  "step": 2000,
+  "train_loss": 0.1421
+ },
+ {
+  "em": 0.85,
+  "n": 280,
+  "correct": 238,
+  "per_family": {
+   "count": 0.775,
+   "exist": 1.0,
+   "color": 0.95,
+   "shape": 0.9,
+   "leftright": 0.825,
+   "nearest": 0.75,
+   "farthest": 0.75
+  },
+  "relational": 0.775,
+  "nonrelational": 0.906,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2100,
+  "train_loss": 0.13218
+ },
+ {
+  "em": 0.8714,
+  "n": 280,
+  "correct": 244,
+  "per_family": {
+   "count": 0.875,
+   "exist": 1.0,
+   "color": 1.0,
+   "shape": 0.925,
+   "leftright": 0.85,
+   "nearest": 0.65,
+   "farthest": 0.8
+  },
+  "relational": 0.767,
+  "nonrelational": 0.95,
+  "examples": [
+   [
+    "2",
+    "1"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2200,
+  "train_loss": 0.16228
+ },
+ {
+  "em": 0.8821,
+  "n": 280,
+  "correct": 247,
+  "per_family": {
+   "count": 0.95,
+   "exist": 1.0,
+   "color": 0.925,
+   "shape": 0.875,
+   "leftright": 0.9,
+   "nearest": 0.725,
+   "farthest": 0.8
+  },
+  "relational": 0.808,
+  "nonrelational": 0.938,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2300,
+  "train_loss": 0.12759
+ },
+ {
+  "em": 0.8643,
+  "n": 280,
+  "correct": 242,
+  "per_family": {
+   "count": 0.875,
+   "exist": 1.0,
+   "color": 0.95,
+   "shape": 0.925,
+   "leftright": 0.95,
+   "nearest": 0.725,
+   "farthest": 0.625
+  },
+  "relational": 0.767,
+  "nonrelational": 0.938,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2400,
+  "train_loss": 0.11038
+ },
+ {
+  "em": 0.8321,
+  "n": 280,
+  "correct": 233,
+  "per_family": {
+   "count": 0.75,
+   "exist": 1.0,
+   "color": 0.925,
+   "shape": 0.925,
+   "leftright": 0.875,
+   "nearest": 0.6,
+   "farthest": 0.75
+  },
+  "relational": 0.742,
+  "nonrelational": 0.9,
+  "examples": [
+   [
+    "2",
+    "3"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2500,
+  "train_loss": 0.14544
+ },
+ {
+  "em": 0.8536,
+  "n": 280,
+  "correct": 239,
+  "per_family": {
+   "count": 0.825,
+   "exist": 1.0,
+   "color": 0.9,
+   "shape": 0.9,
+   "leftright": 0.9,
+   "nearest": 0.7,
+   "farthest": 0.75
+  },
+  "relational": 0.783,
+  "nonrelational": 0.906,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2600,
+  "train_loss": 0.13502
+ },
+ {
+  "em": 0.8571,
+  "n": 280,
+  "correct": 240,
+  "per_family": {
+   "count": 0.925,
+   "exist": 1.0,
+   "color": 0.95,
+   "shape": 0.875,
+   "leftright": 0.875,
+   "nearest": 0.7,
+   "farthest": 0.675
+  },
+  "relational": 0.75,
+  "nonrelational": 0.938,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2700,
+  "train_loss": 0.13253
+ },
+ {
+  "em": 0.8571,
+  "n": 280,
+  "correct": 240,
+  "per_family": {
+   "count": 0.8,
+   "exist": 1.0,
+   "color": 0.9,
+   "shape": 0.9,
+   "leftright": 0.875,
+   "nearest": 0.8,
+   "farthest": 0.725
+  },
+  "relational": 0.8,
+  "nonrelational": 0.9,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2800,
+  "train_loss": 0.11673
+ },
+ {
+  "em": 0.8536,
+  "n": 280,
+  "correct": 239,
+  "per_family": {
+   "count": 0.925,
+   "exist": 1.0,
+   "color": 0.925,
+   "shape": 0.9,
+   "leftright": 0.925,
+   "nearest": 0.6,
+   "farthest": 0.7
+  },
+  "relational": 0.742,
+  "nonrelational": 0.938,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 2900,
+  "train_loss": 0.15038
+ },
+ {
+  "em": 0.8714,
+  "n": 280,
+  "correct": 244,
+  "per_family": {
+   "count": 0.875,
+   "exist": 1.0,
+   "color": 0.925,
+   "shape": 0.95,
+   "leftright": 0.9,
+   "nearest": 0.65,
+   "farthest": 0.8
+  },
+  "relational": 0.783,
+  "nonrelational": 0.938,
+  "examples": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "no",
+    "no"
+   ],
+   [
+    "green",
+    "green"
+   ],
+   [
+    "circle",
+    "circle"
+   ],
+   [
+    "right",
+    "right"
+   ],
+   [
+    "blue",
+    "yellow"
+   ]
+  ],
+  "step": 3000,
+  "train_loss": 0.1406
+ }
+]

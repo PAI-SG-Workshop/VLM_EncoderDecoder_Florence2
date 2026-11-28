@@ -1,0 +1,18 @@
+{
+ "name": "vqa_florence2_large_s778",
+ "model": "florence-community/Florence-2-large",
+ "revision": "4271c66b88cdbc05735372ec13b2360108de5317",
+ "mode": "lora",
+ "seed": 778,
+ "lr": 0.0002,
+ "eff_batch": 8,
+ "micro": 2,
+ "accum": 4,
+ "steps": 3000,
+ "short": 1000,
+ "gc": true,
+ "trainable_params": 8650752,
+ "dtypes": [
+  "torch.float32"
+ ]
+}

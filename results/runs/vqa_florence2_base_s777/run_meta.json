@@ -1,0 +1,18 @@
+{
+ "name": "vqa_florence2_base_s777",
+ "model": "florence-community/Florence-2-base",
+ "revision": "00921df66db728a9ceb750f5eca43e5c203a2051",
+ "mode": "full",
+ "seed": 777,
+ "lr": 2e-05,
+ "eff_batch": 8,
+ "micro": 1,
+ "accum": 8,
+ "steps": 3000,
+ "short": 1000,
+ "gc": false,
+ "trainable_params": 231443968,
+ "dtypes": [
+  "torch.float32"
+ ]
+}
